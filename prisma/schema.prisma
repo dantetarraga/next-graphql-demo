@@ -1,0 +1,32 @@
+
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+datasource db {
+  provider = "sqlite"
+}
+
+model Game {
+  id            Int        @id @default(autoincrement())
+  name          String
+  released      String?
+  rating        Float      @default(0)
+  backgroundImage String?
+  favorite      Boolean    @default(false)
+  genres        Genre[]
+  platforms     Platform[]
+}
+
+model Genre {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+  games Game[]
+}
+
+model Platform {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+  games Game[]
+}
