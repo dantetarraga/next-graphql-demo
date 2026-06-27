@@ -3,6 +3,13 @@
 Catálogo de videojuegos que demuestra GraphQL fullstack con Next.js. El cliente pide exactamente los campos que necesita, no más.
 
 ---
+# Integrantes
+
+1. Davel Reymundo Gobea    
+2. Humberto Alejandro Lizana Ventura
+3. Dante Tarraga Usca
+
+---
 
 ## Cómo funciona GraphQL en este proyecto
 
